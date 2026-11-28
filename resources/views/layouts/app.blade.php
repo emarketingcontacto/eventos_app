@@ -12,6 +12,15 @@
         <meta name="google-site-verification" content="HD-dKydKK4OsLA0a2HRnwFG_eDk6Lur_jxPmDqI6lhM" />
     {{-- Goole Search Console end --}}
 
+    {{-- Google Tag Manager --}}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PGQM766Z"></script>
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        </script>
+    {{-- end Google Tag Manager --}}
+
     {{-- schema local  --}}
     @include('partials.schema-local')
 
